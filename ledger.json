@@ -12,8 +12,8 @@
   "missions": {
    "all": 173,
    "open": 83,
-   "research": 105,
    "field": 68,
+   "research": 105,
    "closed": 90
   },
   "threads": {
@@ -24,8 +24,8 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1615,
-  "videos": 96,
+  "listings": 1616,
+  "videos": 97,
   "ours": {
    "no reason given": 1,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
@@ -78,7 +78,7 @@
   "expired": 23,
   "narrowed": 17,
   "merged": 8,
-  "first_due": "2026-11-28"
+  "first_due": "2026-11-29"
  },
  "key_watch": {
   "since": "2026-10-07",
