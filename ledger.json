@@ -3,18 +3,18 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5185,
+   "all": 5191,
+   "mission_endings": 95,
    "thread_endings": 77,
-   "mission_endings": 94,
    "withdrawn": 55,
-   "standing": 4959
+   "standing": 4964
   },
   "missions": {
    "all": 177,
-   "open": 80,
-   "research": 105,
+   "closed": 98,
    "field": 72,
-   "closed": 97
+   "open": 79,
+   "research": 105
   },
   "threads": {
    "all": 119,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1524,
+  "listings": 1451,
   "videos": 98,
   "ours": {
    "no reason given": 1,
@@ -78,7 +78,7 @@
   "expired": 24,
   "narrowed": 17,
   "merged": 8,
-  "first_due": "2026-11-30"
+  "first_due": "2026-12-01"
  },
  "key_watch": {
   "since": "2026-10-07",
