@@ -94,36 +94,6 @@
    }
   },
   {
-   "id": "field:smoke_relief:AK:2026-11-30#find:spaces",
-   "title": "Smoke and bad air: Alaska (1 forecast area)",
-   "content_text": "Find the clean-air or cooling spaces open for Fairbanks Metro Area (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-01T00:54:16Z",
-   "date_modified": "2026-12-01T00:54:16Z",
-   "tags": [
-    "outreach",
-    "outreach.smoke"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-AK-2026-11-30",
-    "objective": "field:smoke_relief:AK:2026-11-30#find:spaces",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1796163300,
-    "jurisdiction": [
-     "us-ak"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "field:cold_relief:NV:2026-12-01#find:centres",
    "title": "Cold-night outreach: Nevada (2 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Sheep Range and Spring Mountains-Red Rock Canyon (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",

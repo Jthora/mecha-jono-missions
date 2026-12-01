@@ -3,18 +3,18 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5365,
-   "mission_endings": 103,
+   "all": 5385,
+   "mission_endings": 104,
    "thread_endings": 77,
    "withdrawn": 53,
-   "standing": 5132
+   "standing": 5151
   },
   "missions": {
-   "all": 172,
-   "open": 75,
-   "research": 105,
+   "all": 171,
    "closed": 97,
-   "field": 67
+   "field": 66,
+   "open": 74,
+   "research": 105
   },
   "threads": {
    "all": 122,
