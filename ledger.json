@@ -3,17 +3,17 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5281,
+   "all": 5297,
    "mission_endings": 102,
-   "withdrawn": 54,
    "thread_endings": 77,
-   "standing": 5048
+   "withdrawn": 53,
+   "standing": 5065
   },
   "missions": {
-   "all": 173,
+   "all": 172,
    "open": 76,
-   "field": 68,
-   "closed": 97,
+   "field": 67,
+   "closed": 96,
    "research": 105
   },
   "threads": {
@@ -24,8 +24,8 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1254,
-  "videos": 101,
+  "listings": 1251,
+  "videos": 102,
   "ours": {
    "no reason given": 1,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
@@ -34,7 +34,7 @@
    "a case thread, retracted: we published it and withdrew it -- it should not have gone out": 1
   },
   "ended": {
-   "heat alerts, withdrawn when the forecast eased": 33
+   "heat alerts, withdrawn when the forecast eased": 32
   }
  },
  "handed_back": [
