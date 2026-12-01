@@ -11,6 +11,31 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-f44ff64f16#check:fix",
+   "title": "Grid Protection Alliance openPDC and openHistorian",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-100730 in Grid Protection Alliance openPDC and openHistorian, published since 2026-10-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-01T17:18:29Z",
+   "date_modified": "2026-12-01T17:18:29Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-f44ff64f16",
+    "objective": "ic-icsa-f44ff64f16#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:smoke_relief:AZ:2026-11-30#find:spaces",
    "title": "Smoke and bad air: Arizona (3 forecast areas)",
    "content_text": "Find the clean-air or cooling spaces open for Maricopa, AZ, Pinal, AZ and Yuma (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -528,31 +553,6 @@
      "us",
      "us-tn"
     ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-f44ff64f16#check:fix",
-   "title": "Grid Protection Alliance openPDC and openHistorian",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-100730 in Grid Protection Alliance openPDC and openHistorian, published since 2026-10-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-11-28T16:41:27Z",
-   "date_modified": "2026-11-28T16:41:27Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-f44ff64f16",
-    "objective": "ic-icsa-f44ff64f16#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
     "presence": "desk",
     "limits": [],
     "record": "wss://record.cosmiccodex.app"
