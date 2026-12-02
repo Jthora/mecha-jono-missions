@@ -3,11 +3,11 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5404,
+   "all": 5406,
    "thread_endings": 78,
    "mission_endings": 105,
    "withdrawn": 53,
-   "standing": 5168
+   "standing": 5170
   },
   "missions": {
    "all": 169,
@@ -24,8 +24,8 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1331,
-  "videos": 103,
+  "listings": 1354,
+  "videos": 104,
   "ours": {
    "no reason given": 1,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
@@ -70,8 +70,8 @@
   }
  ],
  "questions": {
-  "asked": 193,
-  "open": 113,
+  "asked": 194,
+  "open": 114,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
