@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "problems": [],
  "record": {
   "notes": {
-   "all": 5417,
+   "all": 5415,
+   "mission_endings": 106,
    "thread_endings": 78,
-   "mission_endings": 105,
    "withdrawn": 53,
-   "standing": 5181
+   "standing": 5178
   },
   "missions": {
    "all": 169,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1354,
+  "listings": 1350,
   "videos": 104,
   "ours": {
    "no reason given": 1,
