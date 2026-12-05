@@ -3,11 +3,11 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5581,
+   "all": 5591,
+   "withdrawn": 55,
    "mission_endings": 109,
    "thread_endings": 77,
-   "withdrawn": 53,
-   "standing": 5342
+   "standing": 5350
   },
   "missions": {
    "all": 175,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1609,
+  "listings": 1625,
   "videos": 108,
   "ours": {
    "no reason given": 1,
@@ -34,7 +34,7 @@
    "a case thread, retracted: we published it and withdrew it -- it should not have gone out": 1
   },
   "ended": {
-   "heat alerts, withdrawn when the forecast eased": 32
+   "heat alerts, withdrawn when the forecast eased": 34
   }
  },
  "handed_back": [
@@ -78,7 +78,7 @@
   "expired": 24,
   "narrowed": 17,
   "merged": 8,
-  "first_due": "2026-12-05"
+  "first_due": "2026-12-06"
  },
  "key_watch": {
   "since": "2026-10-07",
