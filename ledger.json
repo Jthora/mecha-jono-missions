@@ -10,9 +10,9 @@
    "standing": 5350
   },
   "missions": {
-   "all": 175,
-   "open": 84,
-   "field": 70,
+   "all": 176,
+   "open": 85,
+   "field": 71,
    "closed": 91,
    "research": 105
   },
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1625,
+  "listings": 1726,
   "videos": 108,
   "ours": {
    "no reason given": 1,
