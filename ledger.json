@@ -1,18 +1,18 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "problems": [],
  "record": {
   "notes": {
-   "all": 5570,
+   "all": 5581,
    "mission_endings": 109,
-   "withdrawn": 54,
    "thread_endings": 77,
-   "standing": 5330
+   "withdrawn": 53,
+   "standing": 5342
   },
   "missions": {
-   "all": 172,
-   "open": 81,
-   "field": 67,
+   "all": 175,
+   "open": 84,
+   "field": 70,
    "closed": 91,
    "research": 105
   },
@@ -24,10 +24,10 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1606,
+  "listings": 1609,
   "videos": 108,
   "ours": {
-   "no reason given": 2,
+   "no reason given": 1,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
    "a second copy of something already published": 18,
    "names a person; publishing about people is paused": 1,
@@ -83,7 +83,7 @@
  "key_watch": {
   "since": "2026-10-07",
   "found": 0,
-  "last_run": "2026-12-04"
+  "last_run": "2026-12-05"
  },
  "funding": {
   "_about": "Mecha Jono's funding record, shown on the results ledger (beu/results_ledger.py). ADDED 2026-10-09. lightning_address: the operator's Coinos address, once he has one; it stays off Mecha Jono's Nostr profile until the key switch (K4-N). funders: every organisation that funds us, and any money with conditions, as {name, since, conditions}. Individual tips without conditions are never listed by name.",
