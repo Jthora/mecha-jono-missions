@@ -11,6 +11,31 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-44c2e395c2#check:fix",
+   "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2024-56719 in Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP, published since 2026-10-13.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-06T06:21:33Z",
+   "date_modified": "2026-12-06T06:21:33Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-44c2e395c2",
+    "objective": "ic-icsa-44c2e395c2#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:CO:2026-12-05#find:centres",
    "title": "Cold-night outreach: Colorado (7 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Central and East Adams and Arapahoe Counties, Elbert/Central and East Douglas Counties Above 6000 Feet, Jefferson and West Douglas Counties Above 6000…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -971,36 +996,6 @@
    }
   },
   {
-   "id": "field:cold_relief:ID:2026-12-04#find:centres",
-   "title": "Cold-night outreach: Idaho (6 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Bear Lake Valley, Bear River Range, Blackfoot Mountains, Caribou Range and 2 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=ID",
-   "date_published": "2026-12-05T11:32:56Z",
-   "date_modified": "2026-12-05T11:32:56Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-ID-2026-12-04",
-    "objective": "field:cold_relief:ID:2026-12-04#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1796536800,
-    "jurisdiction": [
-     "us-id"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "ic-jurisdiction-466b1b65f4#status:veterans-mind-health-foundation",
    "title": "Gainesville, FL",
    "content_text": "Find whether Veterans Mind Health Foundation (ZIP 32606) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -1597,31 +1592,6 @@
    "_mission": {
     "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-f1dbd6d141",
     "objective": "ic-icsa-f1dbd6d141#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-44c2e395c2#check:fix",
-   "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2024-56719 in Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP, published since 2026-10-13.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-03T11:37:32Z",
-   "date_modified": "2026-12-03T11:37:32Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-44c2e395c2",
-    "objective": "ic-icsa-44c2e395c2#check:fix",
     "takers": [
      "human",
      "agent"
