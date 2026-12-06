@@ -3,17 +3,17 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5614,
+   "all": 5613,
+   "withdrawn": 54,
    "mission_endings": 111,
    "thread_endings": 77,
-   "withdrawn": 53,
-   "standing": 5373
+   "standing": 5371
   },
   "missions": {
    "all": 176,
    "open": 84,
-   "research": 105,
    "field": 71,
+   "research": 105,
    "closed": 92
   },
   "threads": {
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1698,
+  "listings": 1704,
   "videos": 109,
   "ours": {
    "no reason given": 1,
@@ -34,7 +34,7 @@
    "a case thread, retracted: we published it and withdrew it -- it should not have gone out": 1
   },
   "ended": {
-   "heat alerts, withdrawn when the forecast eased": 32
+   "heat alerts, withdrawn when the forecast eased": 33
   }
  },
  "handed_back": [
