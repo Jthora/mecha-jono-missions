@@ -3,9 +3,9 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5624,
+   "all": 5625,
+   "thread_endings": 78,
    "mission_endings": 112,
-   "thread_endings": 77,
    "withdrawn": 53,
    "standing": 5382
   },
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1630,
+  "listings": 1631,
   "videos": 111,
   "ours": {
    "no reason given": 1,
