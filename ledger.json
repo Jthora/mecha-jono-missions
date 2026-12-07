@@ -10,11 +10,11 @@
    "standing": 5483
   },
   "missions": {
-   "all": 178,
-   "closed": 99,
-   "field": 73,
+   "all": 177,
    "open": 79,
-   "research": 105
+   "field": 72,
+   "research": 105,
+   "closed": 98
   },
   "threads": {
    "all": 122,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1551,
+  "listings": 1530,
   "videos": 111,
   "ours": {
    "no reason given": 1,
@@ -70,12 +70,12 @@
   }
  ],
  "questions": {
-  "asked": 199,
+  "asked": 200,
   "open": 118,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
-  "expired": 25,
+  "expired": 26,
   "narrowed": 17,
   "merged": 8,
   "first_due": "2026-12-07"
