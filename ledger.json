@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1237,
+  "listings": 1230,
   "videos": 113,
   "ours": {
    "no reason given": 1,
@@ -71,11 +71,11 @@
  ],
  "questions": {
   "asked": 201,
-  "open": 119,
+  "open": 118,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
-  "expired": 26,
+  "expired": 27,
   "narrowed": 17,
   "merged": 8,
   "first_due": "2026-12-08"
