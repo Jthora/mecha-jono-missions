@@ -3,23 +3,23 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5859,
+   "all": 5863,
+   "thread_endings": 80,
    "mission_endings": 124,
-   "thread_endings": 79,
    "withdrawn": 53,
-   "standing": 5603
+   "standing": 5606
   },
   "missions": {
    "all": 168,
-   "open": 77,
-   "field": 63,
-   "closed": 91,
-   "research": 105
+   "closed": 92,
+   "research": 105,
+   "open": 76,
+   "field": 63
   },
   "threads": {
    "all": 122,
-   "open": 52,
-   "not_worth_pursuing": 7,
+   "not_worth_pursuing": 8,
+   "open": 51,
    "superseded": 61,
    "unsupported": 1,
    "retracted": 1
@@ -70,8 +70,8 @@
   }
  ],
  "questions": {
-  "asked": 202,
-  "open": 119,
+  "asked": 203,
+  "open": 120,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
