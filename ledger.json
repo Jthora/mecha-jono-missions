@@ -3,11 +3,11 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5871,
-   "thread_endings": 80,
+   "all": 5875,
+   "thread_endings": 81,
    "mission_endings": 124,
    "withdrawn": 53,
-   "standing": 5614
+   "standing": 5617
   },
   "missions": {
    "all": 169,
@@ -78,7 +78,7 @@
   "expired": 27,
   "narrowed": 17,
   "merged": 8,
-  "first_due": "2026-12-09"
+  "first_due": "2026-12-10"
  },
  "key_watch": {
   "since": "2026-10-07",
