@@ -3,11 +3,11 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5953,
+   "all": 5958,
    "mission_endings": 125,
    "thread_endings": 78,
    "withdrawn": 53,
-   "standing": 5697
+   "standing": 5702
   },
   "missions": {
    "all": 171,
@@ -71,11 +71,11 @@
  ],
  "questions": {
   "asked": 206,
-  "open": 123,
+  "open": 122,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
-  "expired": 27,
+  "expired": 28,
   "narrowed": 17,
   "merged": 8,
   "first_due": "2026-12-11"
