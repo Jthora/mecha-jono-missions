@@ -3,11 +3,11 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 5971,
+   "all": 5972,
    "mission_endings": 125,
    "thread_endings": 78,
    "withdrawn": 53,
-   "standing": 5715
+   "standing": 5716
   },
   "missions": {
    "all": 173,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1371,
+  "listings": 1368,
   "videos": 119,
   "ours": {
    "no reason given": 1,
@@ -70,8 +70,8 @@
   }
  ],
  "questions": {
-  "asked": 206,
-  "open": 121,
+  "asked": 207,
+  "open": 122,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
