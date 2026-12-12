@@ -3,17 +3,17 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 6068,
+   "all": 6069,
+   "mission_endings": 128,
    "withdrawn": 55,
-   "mission_endings": 127,
    "thread_endings": 78,
    "standing": 5808
   },
   "missions": {
    "all": 178,
-   "open": 85,
+   "open": 84,
    "field": 72,
-   "closed": 93,
+   "closed": 94,
    "research": 106
   },
   "threads": {
@@ -25,7 +25,7 @@
    "retracted": 1
   },
   "listings": 1457,
-  "videos": 121,
+  "videos": 122,
   "ours": {
    "no reason given": 3,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
