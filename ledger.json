@@ -1,18 +1,18 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "problems": [],
  "record": {
   "notes": {
-   "all": 6020,
+   "all": 6021,
    "mission_endings": 125,
    "thread_endings": 78,
    "withdrawn": 53,
-   "standing": 5764
+   "standing": 5765
   },
   "missions": {
-   "all": 174,
-   "open": 83,
-   "field": 68,
+   "all": 175,
+   "open": 84,
+   "field": 69,
    "research": 106,
    "closed": 91
   },
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1434,
+  "listings": 1431,
   "videos": 120,
   "ours": {
    "no reason given": 1,
