@@ -5,9 +5,9 @@
   "notes": {
    "all": 6090,
    "mission_endings": 132,
-   "withdrawn": 55,
    "thread_endings": 78,
-   "standing": 5825
+   "withdrawn": 53,
+   "standing": 5827
   },
   "missions": {
    "all": 180,
@@ -24,10 +24,10 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1309,
-  "videos": 122,
+  "listings": 1285,
+  "videos": 123,
   "ours": {
-   "no reason given": 3,
+   "no reason given": 1,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
    "a second copy of something already published": 18,
    "names a person; publishing about people is paused": 1,
