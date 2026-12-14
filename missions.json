@@ -186,66 +186,6 @@
    }
   },
   {
-   "id": "field:cold_relief:WA:2026-12-13#find:centres",
-   "title": "Cold-night outreach: Washington (3 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Northeast Blue Mountains, Northern Blue Mountains of Oregon and Northwest Blue Mountains (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=WA",
-   "date_published": "2026-12-13T00:35:06Z",
-   "date_modified": "2026-12-13T00:35:06Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-WA-2026-12-13",
-    "objective": "field:cold_relief:WA:2026-12-13#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797249600,
-    "jurisdiction": [
-     "us-wa"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:OR:2026-12-13#find:centres",
-   "title": "Cold-night outreach: Oregon (2 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Northern Blue Mountains of Oregon and Northwest Blue Mountains (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=OR",
-   "date_published": "2026-12-12T20:05:57Z",
-   "date_modified": "2026-12-12T20:05:57Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-OR-2026-12-13",
-    "objective": "field:cold_relief:OR:2026-12-13#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797249600,
-    "jurisdiction": [
-     "us-or"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "ic-jurisdiction-ebe9a56d12#status:homeless-nexus",
    "title": "Garland, TX",
    "content_text": "Find whether Homeless Nexus (ZIP 75043) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
