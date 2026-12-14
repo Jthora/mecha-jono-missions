@@ -11,6 +11,31 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-6f42430dc4#check:fix",
+   "title": "Siemens Industrial Software Products",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-111497 in Siemens Industrial Software Products, published since 2026-11-10.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-14T08:10:54Z",
+   "date_modified": "2026-12-14T08:10:54Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-6f42430dc4",
+    "objective": "ic-icsa-6f42430dc4#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:MO:2026-12-13#find:centres",
    "title": "Cold-night outreach: Missouri (10 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Barry, Christian, Greene, Lawrence and 6 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -1633,31 +1658,6 @@
    "_mission": {
     "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-1bb785ea79",
     "objective": "ic-icsa-1bb785ea79#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-6f42430dc4#check:fix",
-   "title": "Siemens Industrial Software Products",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-111497 in Siemens Industrial Software Products, published since 2026-11-10.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-11T07:21:14Z",
-   "date_modified": "2026-12-11T07:21:14Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-6f42430dc4",
-    "objective": "ic-icsa-6f42430dc4#check:fix",
     "takers": [
      "human",
      "agent"
