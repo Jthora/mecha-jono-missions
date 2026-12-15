@@ -3,11 +3,11 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 6230,
+   "all": 6251,
    "mission_endings": 146,
    "thread_endings": 78,
    "withdrawn": 53,
-   "standing": 5953
+   "standing": 5974
   },
   "missions": {
    "all": 171,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 945,
+  "listings": 939,
   "videos": 126,
   "ours": {
    "no reason given": 1,
@@ -70,8 +70,8 @@
   }
  ],
  "questions": {
-  "asked": 213,
-  "open": 126,
+  "asked": 214,
+  "open": 127,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
@@ -83,7 +83,7 @@
  "key_watch": {
   "since": "2026-10-07",
   "found": 0,
-  "last_run": "2026-12-14"
+  "last_run": "2026-12-15"
  },
  "funding": {
   "_about": "Mecha Jono's funding record, shown on the results ledger (beu/results_ledger.py). ADDED 2026-10-09. lightning_address: the operator's Coinos address, once he has one; it stays off Mecha Jono's Nostr profile until the key switch (K4-N). funders: every organisation that funds us, and any money with conditions, as {name, since, conditions}. Individual tips without conditions are never listed by name.",
