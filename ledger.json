@@ -3,11 +3,11 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 6337,
+   "all": 6344,
    "thread_endings": 79,
    "mission_endings": 146,
    "withdrawn": 53,
-   "standing": 6059
+   "standing": 6066
   },
   "missions": {
    "all": 171,
@@ -17,14 +17,14 @@
    "closed": 91
   },
   "threads": {
-   "all": 126,
-   "open": 55,
+   "all": 128,
+   "open": 57,
    "not_worth_pursuing": 8,
    "superseded": 61,
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 968,
+  "listings": 967,
   "videos": 128,
   "ours": {
    "no reason given": 1,
