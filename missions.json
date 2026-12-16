@@ -11,6 +11,62 @@
  "language": "en",
  "items": [
   {
+   "id": "field:sanctioned_online:2026-W51#check:entry",
+   "title": "Tell US networks they serve sanctioned crime and terror networks' sites (5 sites, 4 providers)",
+   "content_text": "Open the OFAC entries for one provider and note the websites each lists.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://sanctionssearch.ofac.treas.gov/",
+   "date_published": "2026-12-16T01:46:15Z",
+   "date_modified": "2026-12-16T01:46:15Z",
+   "tags": [
+    "crime",
+    "crime.sanctioned_online"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-sanctioned_online-2026-W51",
+    "objective": "field:sanctioned_online:2026-W51#check:entry",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797811200,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [
+     "Never open a listed website, never contact the organisation or anyone in it, and never post the sites or names elsewhere. Report only through the provider's or registrar's abuse channel, with OFAC's own entry: the listing is OFAC's, and a site may have changed hands since, which the provider can check."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:malware_takedown:2026-W51#check:records",
+   "title": "Get long-lived malware taken down (1998 files, 5 providers)",
+   "content_text": "Open the URLhaus records for one provider and confirm they still show online.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://urlhaus.abuse.ch/browse/",
+   "date_published": "2026-12-16T01:12:34Z",
+   "date_modified": "2026-12-16T01:12:34Z",
+   "tags": [
+    "cyber",
+    "cyber.malware_takedown"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-malware_takedown-2026-W51",
+    "objective": "field:malware_takedown:2026-W51#check:records",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797811200,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [
+     "Never open, download or run a malware file, and never probe or scan a server. Report only through the provider's abuse channel. A compromised site's owner is a victim: never name or contact them publicly."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:ME:2026-12-16#find:centres",
    "title": "Cold-night outreach: Maine (3 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Northern Piscataquis, Northern Somerset and Northwest Aroostook (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
