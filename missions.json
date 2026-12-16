@@ -11,6 +11,66 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:ME:2026-12-16#find:centres",
+   "title": "Cold-night outreach: Maine (5 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Northeast Aroostook, Northern Penobscot, Northern Piscataquis, Northern Somerset and 1 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=ME",
+   "date_published": "2026-12-16T20:11:53Z",
+   "date_modified": "2026-12-16T20:11:53Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-ME-2026-12-16",
+    "objective": "field:cold_relief:ME:2026-12-16#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797508800,
+    "jurisdiction": [
+     "us-me"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:AK:2026-12-15#find:centres",
+   "title": "Cold-night outreach: Alaska (4 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Aleutians East Borough, Haines Borough and Klukwan, Interior Kuskokwim Delta and Kuskokwim Delta Coast and Nunivak Island (a county 'code blue' page, 211), and write…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AK",
+   "date_published": "2026-12-16T20:11:51Z",
+   "date_modified": "2026-12-16T20:11:51Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-15",
+    "objective": "field:cold_relief:AK:2026-12-15#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797573600,
+    "jurisdiction": [
+     "us-ak"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:CA:2026-12-11#find:centres",
    "title": "Cold-night outreach: California (5 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for East Bay Interior Valleys, North Bay Interior Valleys, Northern Salinas Valley/Hollister Valley and Carmel Valley, Santa Clara Valley Including San Jose and 1 more (a…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -32,36 +92,6 @@
     "valid_until": 1797613200,
     "jurisdiction": [
      "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:AK:2026-12-15#find:centres",
-   "title": "Cold-night outreach: Alaska (4 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Aleutians East Borough, Haines Borough and Klukwan, Interior Kuskokwim Delta and Kuskokwim Delta Coast and Nunivak Island (a county 'code blue' page, 211), and write…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-16T16:57:15Z",
-   "date_modified": "2026-12-16T16:57:15Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-15",
-    "objective": "field:cold_relief:AK:2026-12-15#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797573600,
-    "jurisdiction": [
-     "us-ak"
     ],
     "presence": "desk",
     "limits": [
@@ -172,36 +202,6 @@
     "presence": "desk",
     "limits": [
      "Never open, download or run a malware file, and never probe or scan a server. Report only through the provider's abuse channel. A compromised site's owner is a victim: never name or contact them publicly."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:ME:2026-12-16#find:centres",
-   "title": "Cold-night outreach: Maine (3 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Northern Piscataquis, Northern Somerset and Northwest Aroostook (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=ME",
-   "date_published": "2026-12-16T00:35:25Z",
-   "date_modified": "2026-12-16T00:35:25Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-ME-2026-12-16",
-    "objective": "field:cold_relief:ME:2026-12-16#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797508800,
-    "jurisdiction": [
-     "us-me"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
     ],
     "record": "wss://record.cosmiccodex.app"
    }
