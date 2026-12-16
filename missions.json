@@ -11,6 +11,66 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:ME:2026-12-16#find:centres",
+   "title": "Cold-night outreach: Maine (3 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Northern Piscataquis, Northern Somerset and Northwest Aroostook (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=ME",
+   "date_published": "2026-12-16T00:35:25Z",
+   "date_modified": "2026-12-16T00:35:25Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-ME-2026-12-16",
+    "objective": "field:cold_relief:ME:2026-12-16#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797508800,
+    "jurisdiction": [
+     "us-me"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:CA:2026-12-11#find:centres",
+   "title": "Cold-night outreach: California (5 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for East Bay Interior Valleys, North Bay Interior Valleys, Northern Salinas Valley/Hollister Valley and Carmel Valley, Santa Clara Valley Including San Jose and 1 more (a…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-15T22:53:11Z",
+   "date_modified": "2026-12-15T22:53:11Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
+    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797526800,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:phishing_takedown:2026-W51#check:records",
    "title": "Get phishing pages taken down (117 pages, 3 networks)",
    "content_text": "Open PhishTank's records for one network and confirm each still says it is online.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -60,36 +120,6 @@
     "valid_until": 1797487200,
     "jurisdiction": [
      "us-ak"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:CA:2026-12-11#find:centres",
-   "title": "Cold-night outreach: California (3 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for East Bay Interior Valleys, North Bay Interior Valleys and Southern Salinas Valley/Arroyo Seco and Lake San Antonio (a county 'code blue' page, 211), and write them on…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-15T16:54:26Z",
-   "date_modified": "2026-12-15T16:54:26Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
-    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797440400,
-    "jurisdiction": [
-     "us-ca"
     ],
     "presence": "desk",
     "limits": [
