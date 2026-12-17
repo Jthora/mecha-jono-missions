@@ -11,6 +11,61 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-1bb785ea79#check:fix",
+   "title": "Dynon SkyView HDX EFIS",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-126930 in Dynon SkyView HDX EFIS, published since 2026-12-10.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-17T20:44:10Z",
+   "date_modified": "2026-12-17T20:44:10Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-1bb785ea79",
+    "objective": "ic-icsa-1bb785ea79#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:ID:2026-12-18#find:centres",
+   "title": "Cold-night outreach: Idaho (2 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Central Panhandle Mountains and Northern Panhandle (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=ID",
+   "date_published": "2026-12-17T19:16:42Z",
+   "date_modified": "2026-12-17T19:16:42Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-ID-2026-12-18",
+    "objective": "field:cold_relief:ID:2026-12-18#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797854400,
+    "jurisdiction": [
+     "us-id"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:WA:2026-12-17#find:centres",
    "title": "Cold-night outreach: Washington (9 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Cascades of Pierce and Lewis Counties, Cascades of Snohomish and Northern King Counties, Cascades of Southern King County, Cascades of Whatcom and Skagit Counties and…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -256,31 +311,6 @@
     "limits": [
      "Never open a phishing page, and never type anything into one. Never probe or scan a server. Report only through the network's or registrar's abuse channel. A hacked site's owner is a victim: never name or contact them publicly."
     ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-1bb785ea79#check:fix",
-   "title": "Dynon SkyView HDX EFIS",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-126930 in Dynon SkyView HDX EFIS, published since 2026-12-10.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-14T20:16:07Z",
-   "date_modified": "2026-12-14T20:16:07Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-1bb785ea79",
-    "objective": "ic-icsa-1bb785ea79#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
     "record": "wss://record.cosmiccodex.app"
    }
   },
