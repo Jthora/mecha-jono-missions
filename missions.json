@@ -12,11 +12,11 @@
  "items": [
   {
    "id": "field:cold_relief:AK:2026-12-15#find:centres",
-   "title": "Cold-night outreach: Alaska (2 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Aleutians East Borough and Haines Borough and Klukwan (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "title": "Cold-night outreach: Alaska (3 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Aleutians East Borough, Haines Borough and Klukwan and Municipality of Skagway (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
    "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-16T22:53:23Z",
-   "date_modified": "2026-12-16T22:53:23Z",
+   "date_published": "2026-12-17T02:08:38Z",
+   "date_modified": "2026-12-17T02:08:38Z",
    "tags": [
     "outreach",
     "outreach.cold"
