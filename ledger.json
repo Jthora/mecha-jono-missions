@@ -4,10 +4,10 @@
  "record": {
   "notes": {
    "all": 6522,
+   "withdrawn": 55,
    "mission_endings": 147,
    "thread_endings": 78,
-   "withdrawn": 53,
-   "standing": 6244
+   "standing": 6242
   },
   "missions": {
    "all": 178,
@@ -27,7 +27,7 @@
   "listings": 1078,
   "videos": 131,
   "ours": {
-   "no reason given": 1,
+   "no reason given": 3,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
    "a second copy of something already published": 18,
    "names a person; publishing about people is paused": 1,
@@ -70,8 +70,8 @@
   }
  ],
  "questions": {
-  "asked": 218,
-  "open": 128,
+  "asked": 219,
+  "open": 129,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
