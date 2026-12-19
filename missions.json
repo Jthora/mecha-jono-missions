@@ -11,6 +11,96 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:WA:2026-12-17#find:centres",
+   "title": "Cold-night outreach: Washington (14 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Cascades of Pierce and Lewis Counties, Cascades of Snohomish and Northern King Counties, Cascades of Southern King County, Cascades of Whatcom and Skagit Counties and…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=WA",
+   "date_published": "2026-12-19T07:24:56Z",
+   "date_modified": "2026-12-19T07:24:56Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-WA-2026-12-17",
+    "objective": "field:cold_relief:WA:2026-12-17#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797832800,
+    "jurisdiction": [
+     "us-wa"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:OR:2026-12-20#find:centres",
+   "title": "Cold-night outreach: Oregon (15 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Cascade Foothills of Marion and Linn Counties, Cascades of Lane County, Cascades of Marion and Linn Counties, Central Douglas County and 11 more (a county 'code blue'…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=OR",
+   "date_published": "2026-12-19T07:24:55Z",
+   "date_modified": "2026-12-19T07:24:55Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-OR-2026-12-20",
+    "objective": "field:cold_relief:OR:2026-12-20#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797940800,
+    "jurisdiction": [
+     "us-or"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:CA:2026-12-11#find:centres",
+   "title": "Cold-night outreach: California (30 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Burney Basin, Central Siskiyou County, East Bay Interior Valleys, Eastern Shasta County Mountains and Southern Cascades Above 3000 ft and 26 more (a county 'code blue'…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-19T07:24:53Z",
+   "date_modified": "2026-12-19T07:24:53Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
+    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797958800,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "ic-jurisdiction-333911331e#status:home-away-from-home-teen-shelter",
    "title": "Lancaster, TX",
    "content_text": "Find whether Home Away From Home Teen Shelter (ZIP 75134) still operates: its IRS status today, a current website or phone line, a filing since 15 June 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -203,36 +293,6 @@
    }
   },
   {
-   "id": "field:cold_relief:OR:2026-12-20#find:centres",
-   "title": "Cold-night outreach: Oregon (14 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Cascade Foothills of Marion and Linn Counties, Cascades of Lane County, Cascades of Marion and Linn Counties, Central Douglas County and 10 more (a county 'code blue'…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=OR",
-   "date_published": "2026-12-18T22:22:55Z",
-   "date_modified": "2026-12-18T22:22:55Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-OR-2026-12-20",
-    "objective": "field:cold_relief:OR:2026-12-20#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797940800,
-    "jurisdiction": [
-     "us-or"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "field:cold_relief:MT:2026-12-19#find:centres",
    "title": "Cold-night outreach: Montana (6 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Absaroka/Beartooth Mountains, Bitterroot/Sapphire Mountains, Crazy Mountains, Lower Clark Fork Region and 2 more (a county 'code blue' page, 211), and write them on a…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -254,36 +314,6 @@
     "valid_until": 1797854400,
     "jurisdiction": [
      "us-mt"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:CA:2026-12-11#find:centres",
-   "title": "Cold-night outreach: California (25 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Burney Basin, Central Siskiyou County, East Bay Interior Valleys, Eastern Shasta County Mountains and Southern Cascades Above 3000 ft and 21 more (a county 'code blue'…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-18T22:22:53Z",
-   "date_modified": "2026-12-18T22:22:53Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
-    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797940800,
-    "jurisdiction": [
-     "us-ca"
     ],
     "presence": "desk",
     "limits": [
@@ -676,36 +706,6 @@
     "jurisdiction": [],
     "presence": "desk",
     "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:WA:2026-12-17#find:centres",
-   "title": "Cold-night outreach: Washington (11 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Cascades of Pierce and Lewis Counties, Cascades of Snohomish and Northern King Counties, Cascades of Southern King County, Cascades of Whatcom and Skagit Counties and…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=WA",
-   "date_published": "2026-12-18T07:02:44Z",
-   "date_modified": "2026-12-18T07:02:44Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-WA-2026-12-17",
-    "objective": "field:cold_relief:WA:2026-12-17#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797811200,
-    "jurisdiction": [
-     "us-wa"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
     "record": "wss://record.cosmiccodex.app"
    }
   },
