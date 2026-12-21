@@ -11,6 +11,126 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:AK:2026-12-21#find:centres",
+   "title": "Cold-night outreach: Alaska (5 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Bering Strait Coast, Shishmaref, St Lawrence Island, Western Arctic Coast and 1 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AK",
+   "date_published": "2026-12-20T23:24:14Z",
+   "date_modified": "2026-12-20T23:24:14Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-21",
+    "objective": "field:cold_relief:AK:2026-12-21#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798182000,
+    "jurisdiction": [
+     "us-ak"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:smoke_relief:WY:2026-12-20#find:spaces",
+   "title": "Smoke and bad air: Wyoming (2 forecast areas)",
+   "content_text": "Find the clean-air or cooling spaces open for Northern Campbell and Southern Campbell (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=WY",
+   "date_published": "2026-12-20T22:49:03Z",
+   "date_modified": "2026-12-20T22:49:03Z",
+   "tags": [
+    "outreach",
+    "outreach.smoke"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-WY-2026-12-20",
+    "objective": "field:smoke_relief:WY:2026-12-20#find:spaces",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797897600,
+    "jurisdiction": [
+     "us-wy"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:WA:2026-12-17#find:centres",
+   "title": "Cold-night outreach: Washington (25 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Cascade Foothills of Marion and Linn Counties, Cascades of Pierce and Lewis Counties, Cascades of Snohomish and Northern King Counties, Cascades of Southern King…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=WA",
+   "date_published": "2026-12-20T22:46:44Z",
+   "date_modified": "2026-12-20T22:46:44Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-WA-2026-12-17",
+    "objective": "field:cold_relief:WA:2026-12-17#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797940800,
+    "jurisdiction": [
+     "us-wa"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:OR:2026-12-20#find:centres",
+   "title": "Cold-night outreach: Oregon (18 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Cascade Foothills of Marion and Linn Counties, Cascades of Lane County, Cascades of Marion and Linn Counties, Central Douglas County and 14 more (a county 'code blue'…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=OR",
+   "date_published": "2026-12-20T22:46:43Z",
+   "date_modified": "2026-12-20T22:46:43Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-OR-2026-12-20",
+    "objective": "field:cold_relief:OR:2026-12-20#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797940800,
+    "jurisdiction": [
+     "us-or"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "ic-jurisdiction-3db6fa3d01#status:us-veterans-north-carolina",
    "title": "New Bern, NC",
    "content_text": "Find whether US Veterans-north Carolina (ZIP 28560) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -589,36 +709,6 @@
     "valid_until": 1798124400,
     "jurisdiction": [
      "us-nm"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:WA:2026-12-17#find:centres",
-   "title": "Cold-night outreach: Washington (20 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Cascades of Pierce and Lewis Counties, Cascades of Snohomish and Northern King Counties, Cascades of Southern King County, Central Chelan County and 16 more (a county…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=WA",
-   "date_published": "2026-12-20T19:57:18Z",
-   "date_modified": "2026-12-20T19:57:18Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-WA-2026-12-17",
-    "objective": "field:cold_relief:WA:2026-12-17#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797940800,
-    "jurisdiction": [
-     "us-wa"
     ],
     "presence": "desk",
     "limits": [
@@ -3292,36 +3382,6 @@
    }
   },
   {
-   "id": "field:cold_relief:OR:2026-12-20#find:centres",
-   "title": "Cold-night outreach: Oregon (16 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Cascade Foothills of Marion and Linn Counties, Cascades of Lane County, Cascades of Marion and Linn Counties, Central Douglas County and 12 more (a county 'code blue'…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=OR",
-   "date_published": "2026-12-19T22:44:40Z",
-   "date_modified": "2026-12-19T22:44:40Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-OR-2026-12-20",
-    "objective": "field:cold_relief:OR:2026-12-20#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797940800,
-    "jurisdiction": [
-     "us-or"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "ic-icsa-32a9d4459b#check:fix",
    "title": "Siemens SICAM FCM Configurator",
    "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-121879 in Siemens SICAM FCM Configurator, published since 2026-12-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -3493,90 +3553,6 @@
     "jurisdiction": [],
     "presence": "desk",
     "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:sanctioned_online:2026-W51#check:entry",
-   "title": "Tell US networks they serve sanctioned crime and terror networks' sites (5 sites, 4 providers)",
-   "content_text": "Open the OFAC entries for one provider and note the websites each lists.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://sanctionssearch.ofac.treas.gov/",
-   "date_published": "2026-12-16T01:46:15Z",
-   "date_modified": "2026-12-16T01:46:15Z",
-   "tags": [
-    "crime",
-    "crime.sanctioned_online"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-sanctioned_online-2026-W51",
-    "objective": "field:sanctioned_online:2026-W51#check:entry",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797811200,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [
-     "Never open a listed website, never contact the organisation or anyone in it, and never post the sites or names elsewhere. Report only through the provider's or registrar's abuse channel, with OFAC's own entry: the listing is OFAC's, and a site may have changed hands since, which the provider can check."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:malware_takedown:2026-W51#check:records",
-   "title": "Get long-lived malware taken down (1998 files, 5 providers)",
-   "content_text": "Open the URLhaus records for one provider and confirm they still show online.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://urlhaus.abuse.ch/browse/",
-   "date_published": "2026-12-16T01:12:34Z",
-   "date_modified": "2026-12-16T01:12:34Z",
-   "tags": [
-    "cyber",
-    "cyber.malware_takedown"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-malware_takedown-2026-W51",
-    "objective": "field:malware_takedown:2026-W51#check:records",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797811200,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [
-     "Never open, download or run a malware file, and never probe or scan a server. Report only through the provider's abuse channel. A compromised site's owner is a victim: never name or contact them publicly."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:phishing_takedown:2026-W51#check:records",
-   "title": "Get phishing pages taken down (117 pages, 3 networks)",
-   "content_text": "Open PhishTank's records for one network and confirm each still says it is online.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://phishtank.org/",
-   "date_published": "2026-12-15T18:03:40Z",
-   "date_modified": "2026-12-15T18:03:40Z",
-   "tags": [
-    "cyber",
-    "cyber.phishing"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-phishing_takedown-2026-W51",
-    "objective": "field:phishing_takedown:2026-W51#check:records",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797811200,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [
-     "Never open a phishing page, and never type anything into one. Never probe or scan a server. Report only through the network's or registrar's abuse channel. A hacked site's owner is a victim: never name or contact them publicly."
-    ],
     "record": "wss://record.cosmiccodex.app"
    }
   },
