@@ -11,6 +11,31 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-09f5d11609#check:fix",
+   "title": "Tenda Technology Co. HG15",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-134905 in Tenda Technology Co. HG15, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-21T15:33:13Z",
+   "date_modified": "2026-12-21T15:33:13Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-09f5d11609",
+    "objective": "ic-icsa-09f5d11609#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:WA:2026-12-17#find:centres",
    "title": "Cold-night outreach: Washington (13 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Cascade Foothills of Marion and Linn Counties, Clackamas County Cascade Foothills, Lane County Cascade Foothills, Lower Slopes of the Eastern Washington Cascades Crest…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -3689,31 +3714,6 @@
    "_mission": {
     "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-b96b7f8b2f",
     "objective": "ic-icsa-b96b7f8b2f#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-09f5d11609#check:fix",
-   "title": "Tenda Technology Co. HG15",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-134905 in Tenda Technology Co. HG15, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-18T14:52:41Z",
-   "date_modified": "2026-12-18T14:52:41Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-09f5d11609",
-    "objective": "ic-icsa-09f5d11609#check:fix",
     "takers": [
      "human",
      "agent"
