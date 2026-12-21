@@ -3,18 +3,18 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 6797,
-   "mission_endings": 157,
+   "all": 6806,
+   "mission_endings": 159,
    "thread_endings": 80,
    "withdrawn": 53,
-   "standing": 6507
+   "standing": 6514
   },
   "missions": {
    "all": 192,
-   "open": 93,
-   "research": 112,
+   "closed": 101,
    "field": 80,
-   "closed": 99
+   "open": 91,
+   "research": 112
   },
   "threads": {
    "all": 133,
@@ -24,8 +24,8 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 977,
-  "videos": 135,
+  "listings": 974,
+  "videos": 137,
   "ours": {
    "no reason given": 1,
    "Mixmag's terms allow linking to its site only with its prior written consent": 1,
@@ -71,11 +71,11 @@
  ],
  "questions": {
   "asked": 229,
-  "open": 134,
+  "open": 133,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
-  "expired": 39,
+  "expired": 40,
   "narrowed": 17,
   "merged": 8,
   "first_due": "2026-12-22"
