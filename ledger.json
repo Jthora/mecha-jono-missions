@@ -3,18 +3,18 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 6688,
+   "all": 6769,
    "mission_endings": 156,
    "withdrawn": 55,
    "thread_endings": 80,
-   "standing": 6397
+   "standing": 6478
   },
   "missions": {
-   "all": 191,
+   "all": 190,
    "open": 91,
-   "field": 79,
-   "closed": 100,
-   "research": 112
+   "research": 112,
+   "field": 78,
+   "closed": 99
   },
   "threads": {
    "all": 133,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1160,
+  "listings": 1147,
   "videos": 134,
   "ours": {
    "no reason given": 1,
@@ -70,8 +70,8 @@
   }
  ],
  "questions": {
-  "asked": 226,
-  "open": 131,
+  "asked": 227,
+  "open": 132,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
