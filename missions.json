@@ -11,6 +11,124 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:CA:2026-12-11#find:centres",
+   "title": "Cold-night outreach: California (53 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Apple and Lucerne Valleys, Butte County Below 1000 ft, Capay Hills of Yolo County and Vaca Hills of Solano County, Central Colusa County Including Interstate 5 and 49…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-22T02:41:08Z",
+   "date_modified": "2026-12-22T02:41:08Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
+    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798045200,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:MO:2026-12-22#find:centres",
+   "title": "Cold-night outreach: Missouri (3 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Atchison, Holt and Nodaway (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=MO",
+   "date_published": "2026-12-22T02:09:48Z",
+   "date_modified": "2026-12-22T02:09:48Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-MO-2026-12-22",
+    "objective": "field:cold_relief:MO:2026-12-22#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798059600,
+    "jurisdiction": [
+     "us-mo"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:KS:2026-12-22#find:centres",
+   "title": "Cold-night outreach: Kansas (3 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Brown, Marshall and Nemaha (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=KS",
+   "date_published": "2026-12-22T01:35:53Z",
+   "date_modified": "2026-12-22T01:35:53Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-KS-2026-12-22",
+    "objective": "field:cold_relief:KS:2026-12-22#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798048800,
+    "jurisdiction": [
+     "us-ks"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:sanctioned_online:2026-W52#check:entry",
+   "title": "Tell US networks they serve sanctioned crime and terror networks' sites (5 sites, 5 providers)",
+   "content_text": "Open the OFAC entries for one provider and note the websites each lists.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://sanctionssearch.ofac.treas.gov/",
+   "date_published": "2026-12-22T01:01:35Z",
+   "date_modified": "2026-12-22T01:01:35Z",
+   "tags": [
+    "crime",
+    "crime.sanctioned_online"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-sanctioned_online-2026-W52",
+    "objective": "field:sanctioned_online:2026-W52#check:entry",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798416000,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [
+     "Never open a listed website, never contact the organisation or anyone in it, and never post the sites or names elsewhere. Report only through the provider's or registrar's abuse channel, with OFAC's own entry: the listing is OFAC's, and a site may have changed hands since, which the provider can check."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:malware_takedown:2026-W52#check:records",
    "title": "Get long-lived malware taken down (72199 files, 4 providers)",
    "content_text": "Open the URLhaus records for one provider and confirm they still show online.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -64,36 +182,6 @@
     "presence": "desk",
     "limits": [
      "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:CA:2026-12-11#find:centres",
-   "title": "Cold-night outreach: California (72 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Apple and Lucerne Valleys, Burney Basin, Butte County Below 1000 ft, Capay Hills of Yolo County and Vaca Hills of Solano County and 68 more (a county 'code blue' page…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-21T23:20:58Z",
-   "date_modified": "2026-12-21T23:20:58Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
-    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798045200,
-    "jurisdiction": [
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
     ],
     "record": "wss://record.cosmiccodex.app"
    }
