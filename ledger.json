@@ -3,17 +3,17 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 6865,
+   "all": 6871,
    "mission_endings": 163,
    "thread_endings": 81,
    "withdrawn": 53,
-   "standing": 6568
+   "standing": 6574
   },
   "missions": {
    "all": 189,
-   "closed": 99,
-   "field": 77,
    "open": 90,
+   "field": 77,
+   "closed": 99,
    "research": 112
   },
   "threads": {
@@ -71,11 +71,11 @@
  ],
  "questions": {
   "asked": 231,
-  "open": 135,
+  "open": 134,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
-  "expired": 40,
+  "expired": 41,
   "narrowed": 17,
   "merged": 8,
   "first_due": "2026-12-23"
