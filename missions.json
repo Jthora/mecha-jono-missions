@@ -11,6 +11,124 @@
  "language": "en",
  "items": [
   {
+   "id": "field:malware_takedown:2026-W52#check:records",
+   "title": "Get long-lived malware taken down (72199 files, 4 providers)",
+   "content_text": "Open the URLhaus records for one provider and confirm they still show online.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://urlhaus.abuse.ch/browse/",
+   "date_published": "2026-12-22T00:28:12Z",
+   "date_modified": "2026-12-22T00:28:12Z",
+   "tags": [
+    "cyber",
+    "cyber.malware_takedown"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-malware_takedown-2026-W52",
+    "objective": "field:malware_takedown:2026-W52#check:records",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798416000,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [
+     "Never open, download or run a malware file, and never probe or scan a server. Report only through the provider's abuse channel. A compromised site's owner is a victim: never name or contact them publicly."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:smoke_relief:AK:2026-12-20#find:spaces",
+   "title": "Smoke and bad air: Alaska (1 forecast area)",
+   "content_text": "Find the clean-air or cooling spaces open for Fairbanks Metro Area (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AK",
+   "date_published": "2026-12-21T23:21:06Z",
+   "date_modified": "2026-12-21T23:21:06Z",
+   "tags": [
+    "outreach",
+    "outreach.smoke"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-AK-2026-12-20",
+    "objective": "field:smoke_relief:AK:2026-12-20#find:spaces",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1797984000,
+    "jurisdiction": [
+     "us-ak"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:CA:2026-12-11#find:centres",
+   "title": "Cold-night outreach: California (72 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Apple and Lucerne Valleys, Burney Basin, Butte County Below 1000 ft, Capay Hills of Yolo County and Vaca Hills of Solano County and 68 more (a county 'code blue' page…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-21T23:20:58Z",
+   "date_modified": "2026-12-21T23:20:58Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
+    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798045200,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:AK:2026-12-21#find:centres",
+   "title": "Cold-night outreach: Alaska (8 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Bering Strait Coast, Haines Borough and Klukwan, Kuskokwim Delta Coast and Nunivak Island, Municipality of Skagway and 4 more (a county 'code blue' page, 211), and…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AK",
+   "date_published": "2026-12-21T23:20:57Z",
+   "date_modified": "2026-12-21T23:20:57Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-21",
+    "objective": "field:cold_relief:AK:2026-12-21#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798182000,
+    "jurisdiction": [
+     "us-ak"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "ic-icsa-b96b7f8b2f#check:fix",
    "title": "Crebri Technologies ERP",
    "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-147536 in Crebri Technologies ERP, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -126,36 +244,6 @@
    }
   },
   {
-   "id": "field:cold_relief:CA:2026-12-11#find:centres",
-   "title": "Cold-night outreach: California (40 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Burney Basin, Central Siskiyou County, East Bay Interior Valleys, Eastern Santa Clara Hills and 36 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-21T20:38:48Z",
-   "date_modified": "2026-12-21T20:38:48Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
-    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798045200,
-    "jurisdiction": [
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "ic-icsa-09f5d11609#check:fix",
    "title": "Tenda Technology Co. HG15",
    "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-134905 in Tenda Technology Co. HG15, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -202,36 +290,6 @@
     "valid_until": 1797940800,
     "jurisdiction": [
      "us-or"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:AK:2026-12-21#find:centres",
-   "title": "Cold-night outreach: Alaska (6 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Bering Strait Coast, Kuskokwim Delta Coast and Nunivak Island, Shishmaref, St Lawrence Island and 2 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-21T11:31:28Z",
-   "date_modified": "2026-12-21T11:31:28Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-21",
-    "objective": "field:cold_relief:AK:2026-12-21#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798182000,
-    "jurisdiction": [
-     "us-ak"
     ],
     "presence": "desk",
     "limits": [
@@ -431,36 +489,6 @@
    }
   },
   {
-   "id": "field:smoke_relief:AK:2026-12-20#find:spaces",
-   "title": "Smoke and bad air: Alaska (1 forecast area)",
-   "content_text": "Find the clean-air or cooling spaces open for Fairbanks Metro Area (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-21T05:53:59Z",
-   "date_modified": "2026-12-21T05:53:59Z",
-   "tags": [
-    "outreach",
-    "outreach.smoke"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-AK-2026-12-20",
-    "objective": "field:smoke_relief:AK:2026-12-20#find:spaces",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797910200,
-    "jurisdiction": [
-     "us-ak"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "ic-jurisdiction-c206f2001c#status:angels-of-outreach-inc",
    "title": "Sumter, SC",
    "content_text": "Find whether Angels Of Outreach Inc (ZIP 29153) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -569,36 +597,6 @@
     ],
     "presence": "desk",
     "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:smoke_relief:WY:2026-12-20#find:spaces",
-   "title": "Smoke and bad air: Wyoming (2 forecast areas)",
-   "content_text": "Find the clean-air or cooling spaces open for Northern Campbell and Southern Campbell (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=WY",
-   "date_published": "2026-12-20T22:49:03Z",
-   "date_modified": "2026-12-20T22:49:03Z",
-   "tags": [
-    "outreach",
-    "outreach.smoke"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-WY-2026-12-20",
-    "objective": "field:smoke_relief:WY:2026-12-20#find:spaces",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1797897600,
-    "jurisdiction": [
-     "us-wy"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
     "record": "wss://record.cosmiccodex.app"
    }
   },
