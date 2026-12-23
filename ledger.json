@@ -11,10 +11,10 @@
   },
   "missions": {
    "all": 187,
-   "closed": 98,
-   "field": 75,
    "open": 89,
-   "research": 112
+   "research": 112,
+   "closed": 98,
+   "field": 75
   },
   "threads": {
    "all": 133,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 972,
+  "listings": 969,
   "videos": 140,
   "ours": {
    "no reason given": 1,
