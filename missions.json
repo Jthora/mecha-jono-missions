@@ -11,6 +11,31 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-58e8d8cb9e#check:fix",
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-98432 in Siemens SENTRON 7KT PAC1261 Data Manager, published since 2026-12-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-23T03:59:37Z",
+   "date_modified": "2026-12-23T03:59:37Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-58e8d8cb9e",
+    "objective": "ic-icsa-58e8d8cb9e#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:TX:2026-12-24#find:centres",
    "title": "Cold-night outreach: Texas (8 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Hansford, Lipscomb, Northern Hudspeth Highlands/Hueco Mountains, Ochiltree and 4 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -3448,31 +3473,6 @@
      "us",
      "us-tx"
     ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-58e8d8cb9e#check:fix",
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-98432 in Siemens SENTRON 7KT PAC1261 Data Manager, published since 2026-12-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-20T03:19:09Z",
-   "date_modified": "2026-12-20T03:19:09Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-58e8d8cb9e",
-    "objective": "ic-icsa-58e8d8cb9e#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
     "presence": "desk",
     "limits": [],
     "record": "wss://record.cosmiccodex.app"
