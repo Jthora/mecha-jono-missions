@@ -11,6 +11,66 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:IA:2026-12-22#find:centres",
+   "title": "Cold-night outreach: Iowa (26 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Black Hawk, Boone, Bremer, Buffalo and 22 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=IA",
+   "date_published": "2026-12-24T03:10:13Z",
+   "date_modified": "2026-12-24T03:10:13Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-IA-2026-12-22",
+    "objective": "field:cold_relief:IA:2026-12-22#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798135200,
+    "jurisdiction": [
+     "us-ia"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:AK:2026-12-21#find:centres",
+   "title": "Cold-night outreach: Alaska (7 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Bering Strait Coast, Interior Kenai Peninsula, Portage, Shishmaref and 3 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AK",
+   "date_published": "2026-12-24T03:10:12Z",
+   "date_modified": "2026-12-24T03:10:12Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-21",
+    "objective": "field:cold_relief:AK:2026-12-21#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798200000,
+    "jurisdiction": [
+     "us-ak"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:CO:2026-12-23#find:centres",
    "title": "Cold-night outreach: Colorado (9 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Alamosa Vicinity/Central San Luis Valley Below 8500 Ft, Central Chaffee County Below 9000 Ft, Central Colorado River Basin, Del Norte Vicinity/Northern San Luis Valley…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -96,36 +156,6 @@
     "presence": "desk",
     "limits": [
      "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:AK:2026-12-21#find:centres",
-   "title": "Cold-night outreach: Alaska (9 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Bering Strait Coast, City of Hyder, Interior Kenai Peninsula, Municipality of Skagway and 5 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-24T00:17:37Z",
-   "date_modified": "2026-12-24T00:17:37Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-21",
-    "objective": "field:cold_relief:AK:2026-12-21#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798200000,
-    "jurisdiction": [
-     "us-ak"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
     ],
     "record": "wss://record.cosmiccodex.app"
    }
