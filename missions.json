@@ -11,6 +11,116 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-b96b7f8b2f#check:fix",
+   "title": "Crebri Technologies ERP",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-147536 in Crebri Technologies ERP, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-24T22:23:01Z",
+   "date_modified": "2026-12-24T22:23:01Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-b96b7f8b2f",
+    "objective": "ic-icsa-b96b7f8b2f#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-icsa-1bb785ea79#check:fix",
+   "title": "Dynon SkyView HDX EFIS",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-126930 in Dynon SkyView HDX EFIS, published since 2026-12-10.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-24T22:23:01Z",
+   "date_modified": "2026-12-24T22:23:01Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-1bb785ea79",
+    "objective": "ic-icsa-1bb785ea79#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:smoke_relief:CA:2026-12-23#find:spaces",
+   "title": "Smoke and bad air: California (18 forecast areas)",
+   "content_text": "Find the clean-air or cooling spaces open for Calabasas and Agoura Hills, Catalina and Santa Barbara Islands, Eastern San Fernando Valley, Eastern Santa Monica Mountains Recreational Area and 14 more (libraries, county centres)…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-24T21:25:44Z",
+   "date_modified": "2026-12-24T21:25:44Z",
+   "tags": [
+    "outreach",
+    "outreach.smoke"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-CA-2026-12-23",
+    "objective": "field:smoke_relief:CA:2026-12-23#find:spaces",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798272000,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:CA:2026-12-11#find:centres",
+   "title": "Cold-night outreach: California (23 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Burney Basin, Eastern Shasta County Mountains and Southern Cascades Above 3000 ft, Glenn and Colusa County Coast Range Above 3000 ft, Greater Lake Tahoe Area and 19…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-24T21:25:37Z",
+   "date_modified": "2026-12-24T21:25:37Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
+    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798394400,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:smoke_relief:AZ:2026-12-23#find:spaces",
    "title": "Smoke and bad air: Arizona (2 forecast areas)",
    "content_text": "Find the clean-air or cooling spaces open for Maricopa, AZ and Santa Cruz, AZ (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -36,36 +146,6 @@
     "presence": "desk",
     "limits": [
      "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:CA:2026-12-11#find:centres",
-   "title": "Cold-night outreach: California (21 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Burney Basin, Eastern Shasta County Mountains and Southern Cascades Above 3000 ft, Glenn and Colusa County Coast Range Above 3000 ft, Lassen Volcanic National Park and…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-24T18:23:49Z",
-   "date_modified": "2026-12-24T18:23:49Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
-    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798394400,
-    "jurisdiction": [
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
     ],
     "record": "wss://record.cosmiccodex.app"
    }
@@ -533,36 +613,6 @@
     ],
     "presence": "desk",
     "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:smoke_relief:CA:2026-12-23#find:spaces",
-   "title": "Smoke and bad air: California (18 forecast areas)",
-   "content_text": "Find the clean-air or cooling spaces open for Calabasas and Agoura Hills, Catalina and Santa Barbara Islands, Eastern San Fernando Valley, Eastern Santa Monica Mountains Recreational Area and 14 more (libraries, county centres)…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-24T00:19:56Z",
-   "date_modified": "2026-12-24T00:19:56Z",
-   "tags": [
-    "outreach",
-    "outreach.smoke"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-CA-2026-12-23",
-    "objective": "field:smoke_relief:CA:2026-12-23#find:spaces",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798185600,
-    "jurisdiction": [
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
     "record": "wss://record.cosmiccodex.app"
    }
   },
@@ -1681,31 +1731,6 @@
    }
   },
   {
-   "id": "ic-icsa-b96b7f8b2f#check:fix",
-   "title": "Crebri Technologies ERP",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-147536 in Crebri Technologies ERP, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-21T21:35:53Z",
-   "date_modified": "2026-12-21T21:35:53Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-b96b7f8b2f",
-    "objective": "ic-icsa-b96b7f8b2f#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "field:phishing_takedown:2026-W52#check:records",
    "title": "Get phishing pages taken down (100 pages, 2 networks)",
    "content_text": "Open PhishTank's records for one network and confirm each still says it is online.\nAbout 10 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -1730,31 +1755,6 @@
     "limits": [
      "Never open a phishing page, and never type anything into one. Never probe or scan a server. Report only through the network's or registrar's abuse channel. A hacked site's owner is a victim: never name or contact them publicly."
     ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-1bb785ea79#check:fix",
-   "title": "Dynon SkyView HDX EFIS",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-126930 in Dynon SkyView HDX EFIS, published since 2026-12-10.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-20T21:25:28Z",
-   "date_modified": "2026-12-20T21:25:28Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-1bb785ea79",
-    "objective": "ic-icsa-1bb785ea79#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
     "record": "wss://record.cosmiccodex.app"
    }
   },
