@@ -11,6 +11,66 @@
  "language": "en",
  "items": [
   {
+   "id": "field:smoke_relief:AZ:2026-12-23#find:spaces",
+   "title": "Smoke and bad air: Arizona (2 forecast areas)",
+   "content_text": "Find the clean-air or cooling spaces open for Maricopa, AZ and Santa Cruz, AZ (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AZ",
+   "date_published": "2026-12-24T18:23:56Z",
+   "date_modified": "2026-12-24T18:23:56Z",
+   "tags": [
+    "outreach",
+    "outreach.smoke"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-AZ-2026-12-23",
+    "objective": "field:smoke_relief:AZ:2026-12-23#find:spaces",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798257600,
+    "jurisdiction": [
+     "us-az"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:CA:2026-12-11#find:centres",
+   "title": "Cold-night outreach: California (21 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Burney Basin, Eastern Shasta County Mountains and Southern Cascades Above 3000 ft, Glenn and Colusa County Coast Range Above 3000 ft, Lassen Volcanic National Park and…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-24T18:23:49Z",
+   "date_modified": "2026-12-24T18:23:49Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
+    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798394400,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "ic-icsa-09f5d11609#check:fix",
    "title": "Tenda Technology Co. HG15",
    "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-134905 in Tenda Technology Co. HG15, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -137,36 +197,6 @@
     "jurisdiction": [],
     "presence": "desk",
     "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:IA:2026-12-22#find:centres",
-   "title": "Cold-night outreach: Iowa (8 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Boone, Cerro Gordo, Franklin, Hamilton and 4 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=IA",
-   "date_published": "2026-12-24T09:10:14Z",
-   "date_modified": "2026-12-24T09:10:14Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-IA-2026-12-22",
-    "objective": "field:cold_relief:IA:2026-12-22#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798135200,
-    "jurisdiction": [
-     "us-ia"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
     "record": "wss://record.cosmiccodex.app"
    }
   },
@@ -507,66 +537,6 @@
    }
   },
   {
-   "id": "field:cold_relief:CO:2026-12-23#find:centres",
-   "title": "Cold-night outreach: Colorado (9 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Alamosa Vicinity/Central San Luis Valley Below 8500 Ft, Central Chaffee County Below 9000 Ft, Central Colorado River Basin, Del Norte Vicinity/Northern San Luis Valley…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CO",
-   "date_published": "2026-12-24T01:30:04Z",
-   "date_modified": "2026-12-24T01:30:04Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CO-2026-12-23",
-    "objective": "field:cold_relief:CO:2026-12-23#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798131600,
-    "jurisdiction": [
-     "us-co"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:smoke_relief:AZ:2026-12-23#find:spaces",
-   "title": "Smoke and bad air: Arizona (1 forecast area)",
-   "content_text": "Find the clean-air or cooling spaces open for Maricopa, AZ (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AZ",
-   "date_published": "2026-12-24T00:53:27Z",
-   "date_modified": "2026-12-24T00:53:27Z",
-   "tags": [
-    "outreach",
-    "outreach.smoke"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-AZ-2026-12-23",
-    "objective": "field:smoke_relief:AZ:2026-12-23#find:spaces",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798257600,
-    "jurisdiction": [
-     "us-az"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
    "id": "field:smoke_relief:CA:2026-12-23#find:spaces",
    "title": "Smoke and bad air: California (18 forecast areas)",
    "content_text": "Find the clean-air or cooling spaces open for Calabasas and Agoura Hills, Catalina and Santa Barbara Islands, Eastern San Fernando Valley, Eastern Santa Monica Mountains Recreational Area and 14 more (libraries, county centres)…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -845,36 +815,6 @@
     ],
     "presence": "desk",
     "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:CA:2026-12-11#find:centres",
-   "title": "Cold-night outreach: California (30 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Apple and Lucerne Valleys, Burney Basin, East Bay Interior Valleys, Eastern Shasta County Mountains and Southern Cascades Above 3000 ft and 26 more (a county 'code…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-23T20:52:20Z",
-   "date_modified": "2026-12-23T20:52:20Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CA-2026-12-11",
-    "objective": "field:cold_relief:CA:2026-12-11#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798394400,
-    "jurisdiction": [
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
     "record": "wss://record.cosmiccodex.app"
    }
   },
