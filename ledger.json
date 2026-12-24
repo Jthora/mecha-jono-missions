@@ -5,9 +5,9 @@
   "notes": {
    "all": 6995,
    "mission_endings": 174,
-   "thread_endings": 81,
+   "thread_endings": 80,
    "withdrawn": 53,
-   "standing": 6687
+   "standing": 6688
   },
   "missions": {
    "all": 188,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1033,
+  "listings": 1031,
   "videos": 140,
   "ours": {
    "no reason given": 1,
