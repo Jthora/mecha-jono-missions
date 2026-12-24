@@ -11,6 +11,126 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:CO:2026-12-23#find:centres",
+   "title": "Cold-night outreach: Colorado (9 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Alamosa Vicinity/Central San Luis Valley Below 8500 Ft, Central Chaffee County Below 9000 Ft, Central Colorado River Basin, Del Norte Vicinity/Northern San Luis Valley…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CO",
+   "date_published": "2026-12-24T01:30:04Z",
+   "date_modified": "2026-12-24T01:30:04Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CO-2026-12-23",
+    "objective": "field:cold_relief:CO:2026-12-23#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798131600,
+    "jurisdiction": [
+     "us-co"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:smoke_relief:AZ:2026-12-23#find:spaces",
+   "title": "Smoke and bad air: Arizona (1 forecast area)",
+   "content_text": "Find the clean-air or cooling spaces open for Maricopa, AZ (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AZ",
+   "date_published": "2026-12-24T00:53:27Z",
+   "date_modified": "2026-12-24T00:53:27Z",
+   "tags": [
+    "outreach",
+    "outreach.smoke"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-AZ-2026-12-23",
+    "objective": "field:smoke_relief:AZ:2026-12-23#find:spaces",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798257600,
+    "jurisdiction": [
+     "us-az"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:smoke_relief:CA:2026-12-23#find:spaces",
+   "title": "Smoke and bad air: California (18 forecast areas)",
+   "content_text": "Find the clean-air or cooling spaces open for Calabasas and Agoura Hills, Catalina and Santa Barbara Islands, Eastern San Fernando Valley, Eastern Santa Monica Mountains Recreational Area and 14 more (libraries, county centres)…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CA",
+   "date_published": "2026-12-24T00:19:56Z",
+   "date_modified": "2026-12-24T00:19:56Z",
+   "tags": [
+    "outreach",
+    "outreach.smoke"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-CA-2026-12-23",
+    "objective": "field:smoke_relief:CA:2026-12-23#find:spaces",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798185600,
+    "jurisdiction": [
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:AK:2026-12-21#find:centres",
+   "title": "Cold-night outreach: Alaska (9 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Bering Strait Coast, City of Hyder, Interior Kenai Peninsula, Municipality of Skagway and 5 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=AK",
+   "date_published": "2026-12-24T00:17:37Z",
+   "date_modified": "2026-12-24T00:17:37Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-21",
+    "objective": "field:cold_relief:AK:2026-12-21#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798200000,
+    "jurisdiction": [
+     "us-ak"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "ic-jurisdiction-3db6fa3d01#status:us-veterans-north-carolina",
    "title": "New Bern, NC",
    "content_text": "Find whether US Veterans-north Carolina (ZIP 28560) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -314,36 +434,6 @@
     "valid_until": 1798394400,
     "jurisdiction": [
      "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:cold_relief:AK:2026-12-21#find:centres",
-   "title": "Cold-night outreach: Alaska (6 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Bering Strait Coast, City of Hyder, Municipality of Skagway, Shishmaref and 2 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-23T20:52:19Z",
-   "date_modified": "2026-12-23T20:52:19Z",
-   "tags": [
-    "outreach",
-    "outreach.cold"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-AK-2026-12-21",
-    "objective": "field:cold_relief:AK:2026-12-21#find:centres",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798200000,
-    "jurisdiction": [
-     "us-ak"
     ],
     "presence": "desk",
     "limits": [
