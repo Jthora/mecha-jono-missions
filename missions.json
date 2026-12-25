@@ -11,12 +11,37 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-32a9d4459b#check:fix",
+   "title": "Siemens SICAM FCM Configurator",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-121879 in Siemens SICAM FCM Configurator, published since 2026-12-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-25T22:31:30Z",
+   "date_modified": "2026-12-25T22:31:30Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-32a9d4459b",
+    "objective": "ic-icsa-32a9d4459b#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:CA:2026-12-11#find:centres",
    "title": "Cold-night outreach: California (21 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Burney Basin, Eastern Shasta County Mountains and Southern Cascades Above 3000 ft, Glenn and Colusa County Coast Range Above 3000 ft, Greater Lake Tahoe Area and 17…\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
    "external_url": "https://www.weather.gov/alerts?area=CA",
-   "date_published": "2026-12-25T18:25:21Z",
-   "date_modified": "2026-12-25T18:25:21Z",
+   "date_published": "2026-12-25T21:47:08Z",
+   "date_modified": "2026-12-25T21:47:08Z",
    "tags": [
     "outreach",
     "outreach.cold"
@@ -1607,31 +1632,6 @@
    "_mission": {
     "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-58e8d8cb9e",
     "objective": "ic-icsa-58e8d8cb9e#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-32a9d4459b#check:fix",
-   "title": "Siemens SICAM FCM Configurator",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-121879 in Siemens SICAM FCM Configurator, published since 2026-12-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-22T21:54:27Z",
-   "date_modified": "2026-12-22T21:54:27Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-32a9d4459b",
-    "objective": "ic-icsa-32a9d4459b#check:fix",
     "takers": [
      "human",
      "agent"
