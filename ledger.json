@@ -3,18 +3,18 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 7018,
+   "all": 7020,
    "mission_endings": 174,
    "thread_endings": 80,
    "withdrawn": 53,
-   "standing": 6711
+   "standing": 6713
   },
   "missions": {
-   "all": 190,
+   "all": 189,
    "open": 91,
-   "field": 78,
+   "field": 77,
    "research": 112,
-   "closed": 99
+   "closed": 98
   },
   "threads": {
    "all": 133,
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1115,
+  "listings": 1111,
   "videos": 140,
   "ours": {
    "no reason given": 1,
