@@ -4,16 +4,16 @@
  "record": {
   "notes": {
    "all": 7055,
-   "mission_endings": 181,
+   "mission_endings": 182,
    "thread_endings": 80,
    "withdrawn": 53,
-   "standing": 6741
+   "standing": 6740
   },
   "missions": {
-   "all": 187,
+   "all": 186,
    "closed": 99,
-   "field": 75,
-   "open": 88,
+   "field": 74,
+   "open": 87,
    "research": 112
   },
   "threads": {
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1151,
+  "listings": 1148,
   "videos": 142,
   "ours": {
    "no reason given": 1,
