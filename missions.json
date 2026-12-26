@@ -11,6 +11,66 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:OR:2026-12-26#find:centres",
+   "title": "Cold-night outreach: Oregon (2 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Siskiyou Mountains and Southern Oregon Cascades and South Central Oregon Cascades (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=OR",
+   "date_published": "2026-12-26T02:01:18Z",
+   "date_modified": "2026-12-26T02:01:18Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-OR-2026-12-26",
+    "objective": "field:cold_relief:OR:2026-12-26#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798351200,
+    "jurisdiction": [
+     "us-or"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "field:cold_relief:NV:2026-12-26#find:centres",
+   "title": "Cold-night outreach: Nevada (1 forecast area)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Greater Lake Tahoe Area (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=NV",
+   "date_published": "2026-12-26T01:26:45Z",
+   "date_modified": "2026-12-26T01:26:45Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-NV-2026-12-26",
+    "objective": "field:cold_relief:NV:2026-12-26#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798351200,
+    "jurisdiction": [
+     "us-nv"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:smoke_relief:AK:2026-12-25#find:spaces",
    "title": "Smoke and bad air: Alaska (1 forecast area)",
    "content_text": "Find the clean-air or cooling spaces open for Fairbanks Metro Area (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
