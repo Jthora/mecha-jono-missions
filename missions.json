@@ -11,32 +11,444 @@
  "language": "en",
  "items": [
   {
-   "id": "field:cold_relief:WV:2026-12-27#find:centres",
-   "title": "Cold-night outreach: West Virginia (8 forecast areas)",
-   "content_text": "Find the warming centres and emergency shelter beds open for Eastern Garrett, Eastern Preston, Eastern Tucker, Extreme Western Allegany and 4 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=WV",
-   "date_published": "2026-12-28T18:20:05Z",
-   "date_modified": "2026-12-28T18:20:05Z",
+   "id": "ic-jurisdiction-3db6fa3d01#status:us-veterans-north-carolina",
+   "title": "New Bern, NC",
+   "content_text": "Find whether US Veterans-north Carolina (ZIP 28560) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:41Z",
+   "date_modified": "2026-12-28T23:43:41Z",
    "tags": [
-    "outreach",
-    "outreach.cold"
+    "charity",
+    "charity.revocation"
    ],
    "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-WV-2026-12-27",
-    "objective": "field:cold_relief:WV:2026-12-27#find:centres",
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
+    "objective": "ic-jurisdiction-3db6fa3d01#status:us-veterans-north-carolina",
     "takers": [
      "human",
      "agent"
     ],
     "claims": "many",
-    "valid_until": 1798495200,
+    "valid_until": null,
     "jurisdiction": [
-     "us-wv"
+     "us",
+     "us-nc"
     ],
     "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-3db6fa3d01#status:benjamin-youth-life-empowerment-center",
+   "title": "New Bern, NC",
+   "content_text": "Find whether Benjamin Youth Life Empowerment Center (ZIP 28562) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:41Z",
+   "date_modified": "2026-12-28T23:43:41Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
+    "objective": "ic-jurisdiction-3db6fa3d01#status:benjamin-youth-life-empowerment-center",
+    "takers": [
+     "human",
+     "agent"
     ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-3db6fa3d01#status:liberty-youth-coalition",
+   "title": "New Bern, NC",
+   "content_text": "Find whether Liberty Youth Coalition (ZIP 28562) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:41Z",
+   "date_modified": "2026-12-28T23:43:41Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
+    "objective": "ic-jurisdiction-3db6fa3d01#status:liberty-youth-coalition",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-3db6fa3d01#status:bay-river-outreach-inc",
+   "title": "New Bern, NC",
+   "content_text": "Find whether Bay River Outreach Inc (ZIP 28560) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:41Z",
+   "date_modified": "2026-12-28T23:43:41Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
+    "objective": "ic-jurisdiction-3db6fa3d01#status:bay-river-outreach-inc",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-b752e42ccd#status:sisters-unite-community-womens-outreach",
+   "title": "Palmdale, CA",
+   "content_text": "Find whether Sisters Unite Community Womens Outreach (ZIP 93550) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
+    "objective": "ic-jurisdiction-b752e42ccd#status:sisters-unite-community-womens-outreach",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-b752e42ccd#status:veterans-welcoming-homes",
+   "title": "Palmdale, CA",
+   "content_text": "Find whether Veterans Welcoming Homes (ZIP 93552) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
+    "objective": "ic-jurisdiction-b752e42ccd#status:veterans-welcoming-homes",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-b752e42ccd#status:feed-my-flock-outreach-minitry",
+   "title": "Palmdale, CA",
+   "content_text": "Find whether Feed My Flock Outreach Minitry (ZIP 93552) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
+    "objective": "ic-jurisdiction-b752e42ccd#status:feed-my-flock-outreach-minitry",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-b752e42ccd#status:mary-bell-youth-adult-foundation",
+   "title": "Palmdale, CA",
+   "content_text": "Find whether Mary Bell Youth & Adult Foundation (ZIP 93550) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
+    "objective": "ic-jurisdiction-b752e42ccd#status:mary-bell-youth-adult-foundation",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-b752e42ccd#status:highland-youth-football",
+   "title": "Palmdale, CA",
+   "content_text": "Find whether Highland Youth Football (ZIP 93551) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
+    "objective": "ic-jurisdiction-b752e42ccd#status:highland-youth-football",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-ca"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-icsa-b96b7f8b2f#check:fix",
+   "title": "Crebri Technologies ERP",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-147536 in Crebri Technologies ERP, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-b96b7f8b2f",
+    "objective": "ic-icsa-b96b7f8b2f#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-220d0e78a4#status:touching-lives-crisis-center",
+   "title": "Fayetteville, NC",
+   "content_text": "Find whether Touching Lives Crisis Center (ZIP 28306) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
+    "objective": "ic-jurisdiction-220d0e78a4#status:touching-lives-crisis-center",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-220d0e78a4#status:recovery-made",
+   "title": "Fayetteville, NC",
+   "content_text": "Find whether Recovery Made (ZIP 28312) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
+    "objective": "ic-jurisdiction-220d0e78a4#status:recovery-made",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-220d0e78a4#status:herbert-foundation-and-community-outreac",
+   "title": "Fayetteville, NC",
+   "content_text": "Find whether Herbert Foundation And Community Outreach (ZIP 28311) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
+    "objective": "ic-jurisdiction-220d0e78a4#status:herbert-foundation-and-community-outreac",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-220d0e78a4#status:life-net-recovery-foundation",
+   "title": "Fayetteville, NC",
+   "content_text": "Find whether Life Net Recovery Foundation (ZIP 28304) still operates: its IRS status today, a current website or phone line, a filing since 15 September 2025.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
+    "objective": "ic-jurisdiction-220d0e78a4#status:life-net-recovery-foundation",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-jurisdiction-220d0e78a4#status:supreme-youth-football-inc",
+   "title": "Fayetteville, NC",
+   "content_text": "Find whether Supreme Youth Football Inc (ZIP 28314) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:40Z",
+   "date_modified": "2026-12-28T23:43:40Z",
+   "tags": [
+    "charity",
+    "charity.revocation"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
+    "objective": "ic-jurisdiction-220d0e78a4#status:supreme-youth-football-inc",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [
+     "us",
+     "us-nc"
+    ],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
+   "id": "ic-icsa-32a9d4459b#check:fix",
+   "title": "Siemens SICAM FCM Configurator",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-121879 in Siemens SICAM FCM Configurator, published since 2026-12-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-28T23:43:39Z",
+   "date_modified": "2026-12-28T23:43:39Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-32a9d4459b",
+    "objective": "ic-icsa-32a9d4459b#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
     "record": "wss://record.cosmiccodex.app"
    }
   },
@@ -196,36 +608,6 @@
     "presence": "desk",
     "limits": [
      "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
-    ],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "field:smoke_relief:AK:2026-12-27#find:spaces",
-   "title": "Smoke and bad air: Alaska (1 forecast area)",
-   "content_text": "Find the clean-air or cooling spaces open for Fairbanks Metro Area (libraries, county centres) and note them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "external_url": "https://www.weather.gov/alerts?area=AK",
-   "date_published": "2026-12-28T00:04:01Z",
-   "date_modified": "2026-12-28T00:04:01Z",
-   "tags": [
-    "outreach",
-    "outreach.smoke"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-smoke_relief-AK-2026-12-27",
-    "objective": "field:smoke_relief:AK:2026-12-27#find:spaces",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": 1798498800,
-    "jurisdiction": [
-     "us-ak"
-    ],
-    "presence": "desk",
-    "limits": [
-     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first."
     ],
     "record": "wss://record.cosmiccodex.app"
    }
@@ -445,56 +827,6 @@
      "us",
      "us-tx"
     ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-32a9d4459b#check:fix",
-   "title": "Siemens SICAM FCM Configurator",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-121879 in Siemens SICAM FCM Configurator, published since 2026-12-08.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-25T22:31:30Z",
-   "date_modified": "2026-12-25T22:31:30Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-32a9d4459b",
-    "objective": "ic-icsa-32a9d4459b#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-b96b7f8b2f#check:fix",
-   "title": "Crebri Technologies ERP",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-147536 in Crebri Technologies ERP, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-24T22:23:01Z",
-   "date_modified": "2026-12-24T22:23:01Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-b96b7f8b2f",
-    "objective": "ic-icsa-b96b7f8b2f#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
     "presence": "desk",
     "limits": [],
     "record": "wss://record.cosmiccodex.app"
@@ -830,258 +1162,6 @@
     "jurisdiction": [
      "us",
      "us-va"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-3db6fa3d01#status:us-veterans-north-carolina",
-   "title": "New Bern, NC",
-   "content_text": "Find whether US Veterans-north Carolina (ZIP 28560) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:37Z",
-   "date_modified": "2026-12-23T22:05:37Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
-    "objective": "ic-jurisdiction-3db6fa3d01#status:us-veterans-north-carolina",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-3db6fa3d01#status:benjamin-youth-life-empowerment-center",
-   "title": "New Bern, NC",
-   "content_text": "Find whether Benjamin Youth Life Empowerment Center (ZIP 28562) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:37Z",
-   "date_modified": "2026-12-23T22:05:37Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
-    "objective": "ic-jurisdiction-3db6fa3d01#status:benjamin-youth-life-empowerment-center",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-3db6fa3d01#status:liberty-youth-coalition",
-   "title": "New Bern, NC",
-   "content_text": "Find whether Liberty Youth Coalition (ZIP 28562) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:37Z",
-   "date_modified": "2026-12-23T22:05:37Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
-    "objective": "ic-jurisdiction-3db6fa3d01#status:liberty-youth-coalition",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-3db6fa3d01#status:bay-river-outreach-inc",
-   "title": "New Bern, NC",
-   "content_text": "Find whether Bay River Outreach Inc (ZIP 28560) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:37Z",
-   "date_modified": "2026-12-23T22:05:37Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-3db6fa3d01",
-    "objective": "ic-jurisdiction-3db6fa3d01#status:bay-river-outreach-inc",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-b752e42ccd#status:sisters-unite-community-womens-outreach",
-   "title": "Palmdale, CA",
-   "content_text": "Find whether Sisters Unite Community Womens Outreach (ZIP 93550) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:36Z",
-   "date_modified": "2026-12-23T22:05:36Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
-    "objective": "ic-jurisdiction-b752e42ccd#status:sisters-unite-community-womens-outreach",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-b752e42ccd#status:veterans-welcoming-homes",
-   "title": "Palmdale, CA",
-   "content_text": "Find whether Veterans Welcoming Homes (ZIP 93552) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:36Z",
-   "date_modified": "2026-12-23T22:05:36Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
-    "objective": "ic-jurisdiction-b752e42ccd#status:veterans-welcoming-homes",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-b752e42ccd#status:feed-my-flock-outreach-minitry",
-   "title": "Palmdale, CA",
-   "content_text": "Find whether Feed My Flock Outreach Minitry (ZIP 93552) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:36Z",
-   "date_modified": "2026-12-23T22:05:36Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
-    "objective": "ic-jurisdiction-b752e42ccd#status:feed-my-flock-outreach-minitry",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-b752e42ccd#status:mary-bell-youth-adult-foundation",
-   "title": "Palmdale, CA",
-   "content_text": "Find whether Mary Bell Youth & Adult Foundation (ZIP 93550) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:36Z",
-   "date_modified": "2026-12-23T22:05:36Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
-    "objective": "ic-jurisdiction-b752e42ccd#status:mary-bell-youth-adult-foundation",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-ca"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-b752e42ccd#status:highland-youth-football",
-   "title": "Palmdale, CA",
-   "content_text": "Find whether Highland Youth Football (ZIP 93551) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-23T22:05:36Z",
-   "date_modified": "2026-12-23T22:05:36Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-b752e42ccd",
-    "objective": "ic-jurisdiction-b752e42ccd#status:highland-youth-football",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-ca"
     ],
     "presence": "desk",
     "limits": [],
@@ -1838,146 +1918,6 @@
     "jurisdiction": [
      "us",
      "us-ia"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-220d0e78a4#status:touching-lives-crisis-center",
-   "title": "Fayetteville, NC",
-   "content_text": "Find whether Touching Lives Crisis Center (ZIP 28306) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-20T21:25:27Z",
-   "date_modified": "2026-12-20T21:25:27Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
-    "objective": "ic-jurisdiction-220d0e78a4#status:touching-lives-crisis-center",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-220d0e78a4#status:recovery-made",
-   "title": "Fayetteville, NC",
-   "content_text": "Find whether Recovery Made (ZIP 28312) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-20T21:25:27Z",
-   "date_modified": "2026-12-20T21:25:27Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
-    "objective": "ic-jurisdiction-220d0e78a4#status:recovery-made",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-220d0e78a4#status:herbert-foundation-and-community-outreac",
-   "title": "Fayetteville, NC",
-   "content_text": "Find whether Herbert Foundation And Community Outreach (ZIP 28311) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-20T21:25:27Z",
-   "date_modified": "2026-12-20T21:25:27Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
-    "objective": "ic-jurisdiction-220d0e78a4#status:herbert-foundation-and-community-outreac",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-220d0e78a4#status:life-net-recovery-foundation",
-   "title": "Fayetteville, NC",
-   "content_text": "Find whether Life Net Recovery Foundation (ZIP 28304) still operates: its IRS status today, a current website or phone line, a filing since 15 September 2025.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-20T21:25:27Z",
-   "date_modified": "2026-12-20T21:25:27Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
-    "objective": "ic-jurisdiction-220d0e78a4#status:life-net-recovery-foundation",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
-    ],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-jurisdiction-220d0e78a4#status:supreme-youth-football-inc",
-   "title": "Fayetteville, NC",
-   "content_text": "Find whether Supreme Youth Football Inc (ZIP 28314) still operates: its IRS status today, a current website or phone line, a filing since 15 May 2026.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-20T21:25:27Z",
-   "date_modified": "2026-12-20T21:25:27Z",
-   "tags": [
-    "charity",
-    "charity.revocation"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-jurisdiction-220d0e78a4",
-    "objective": "ic-jurisdiction-220d0e78a4#status:supreme-youth-football-inc",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [
-     "us",
-     "us-nc"
     ],
     "presence": "desk",
     "limits": [],
