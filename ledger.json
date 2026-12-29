@@ -3,16 +3,16 @@
  "problems": [],
  "record": {
   "notes": {
-   "all": 7253,
+   "all": 7262,
    "mission_endings": 196,
    "thread_endings": 80,
    "withdrawn": 53,
-   "standing": 6924
+   "standing": 6933
   },
   "missions": {
-   "all": 181,
-   "open": 84,
-   "field": 69,
+   "all": 182,
+   "open": 85,
+   "field": 70,
    "research": 112,
    "closed": 97
   },
@@ -24,7 +24,7 @@
    "unsupported": 1,
    "retracted": 1
   },
-  "listings": 1122,
+  "listings": 1121,
   "videos": 144,
   "ours": {
    "no reason given": 1,
@@ -70,12 +70,12 @@
   }
  ],
  "questions": {
-  "asked": 240,
+  "asked": 241,
   "open": 134,
   "answered": 5,
   "withdrawn": 0,
   "unanswerable": 26,
-  "expired": 50,
+  "expired": 51,
   "narrowed": 17,
   "merged": 8,
   "first_due": "2026-12-29"
