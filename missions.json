@@ -11,6 +11,31 @@
  "language": "en",
  "items": [
   {
+   "id": "ic-icsa-09f5d11609#check:fix",
+   "title": "Tenda Technology Co. HG15",
+   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-134905 in Tenda Technology Co. HG15, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "date_published": "2026-12-31T12:21:24Z",
+   "date_modified": "2026-12-31T12:21:24Z",
+   "tags": [
+    "cyber",
+    "cyber.ics"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-09f5d11609",
+    "objective": "ic-icsa-09f5d11609#check:fix",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": null,
+    "jurisdiction": [],
+    "presence": "desk",
+    "limits": [],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "ic-icsa-d49d24e00a#check:fix",
    "title": "LPD-MAX LPD-503",
    "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-123793 in LPD-MAX LPD-503, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
@@ -1479,31 +1504,6 @@
    "_mission": {
     "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-32a9d4459b",
     "objective": "ic-icsa-32a9d4459b#check:fix",
-    "takers": [
-     "human",
-     "agent"
-    ],
-    "claims": "many",
-    "valid_until": null,
-    "jurisdiction": [],
-    "presence": "desk",
-    "limits": [],
-    "record": "wss://record.cosmiccodex.app"
-   }
-  },
-  {
-   "id": "ic-icsa-09f5d11609#check:fix",
-   "title": "Tenda Technology Co. HG15",
-   "content_text": "Check the vendor's own site and support channels for a fix or advisory for CVE-2026-134905 in Tenda Technology Co. HG15, published since 2026-12-17.\nAbout 30 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
-   "date_published": "2026-12-28T17:41:17Z",
-   "date_modified": "2026-12-28T17:41:17Z",
-   "tags": [
-    "cyber",
-    "cyber.ics"
-   ],
-   "_mission": {
-    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_ic-icsa-09f5d11609",
-    "objective": "ic-icsa-09f5d11609#check:fix",
     "takers": [
      "human",
      "agent"
