@@ -11,6 +11,36 @@
  "language": "en",
  "items": [
   {
+   "id": "field:cold_relief:CO:2027-01-02#find:centres",
+   "title": "Cold-night outreach: Colorado (2 forecast areas)",
+   "content_text": "Find the warming centres and emergency shelter beds open for Eastern San Juan Mountains Above 10000 Ft and Southwest San Juan Mountains (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
+   "external_url": "https://www.weather.gov/alerts?area=CO",
+   "date_published": "2027-01-02T01:48:43Z",
+   "date_modified": "2027-01-02T01:48:43Z",
+   "tags": [
+    "outreach",
+    "outreach.cold"
+   ],
+   "_mission": {
+    "address": "30079:6301c4d09a014909e5a48b7d0c9aa859eec18804c2fc87eab4e414aa5a319692:starcom_mission_package_field-cold_relief-CO-2027-01-02",
+    "objective": "field:cold_relief:CO:2027-01-02#find:centres",
+    "takers": [
+     "human",
+     "agent"
+    ],
+    "claims": "many",
+    "valid_until": 1798988400,
+    "jurisdiction": [
+     "us-co"
+    ],
+    "presence": "desk",
+    "limits": [
+     "Work in pairs. Never confront anyone, enter private property or take anyone's personal details. Ask before you photograph anyone, and never post faces or the places people sleep. Follow official responders. Look after yourself first. If someone is unresponsive in the cold, call 911 first."
+    ],
+    "record": "wss://record.cosmiccodex.app"
+   }
+  },
+  {
    "id": "field:cold_relief:AZ:2027-01-02#find:centres",
    "title": "Cold-night outreach: Arizona (5 forecast areas)",
    "content_text": "Find the warming centres and emergency shelter beds open for Eastern Mogollon Rim, Kaibab Plateau, Western Mogollon Rim, White Mountains and 1 more (a county 'code blue' page, 211), and write them on a card.\nAbout 20 minutes.\nHand back: what you found, each fact with the URL it came from and the words the source uses. Read the guide's rules first.",
